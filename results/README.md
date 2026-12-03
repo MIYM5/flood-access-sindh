@@ -11,6 +11,7 @@ These files are written by the notebooks to `MyDrive/flood_access_pilot/` and co
 | `gfm_vs_sar_x1_fd59ee.csv` | GFM vs own SAR agreement (CSI) where both observe | Section 3.3 |
 | `stability_x1_fd59ee.csv` | Label stability between windows | Section 3.4 |
 | `window_log_{year}_x1_fd59ee.csv` | Per-window flooded area, roads cut and population cut, by year and scenario | Figure 3 |
+| `provenance_x1_fd59ee.json` | Exact inputs, versions and parameters of the label run | Section 3.2 |
 
 ## model/ (from `03_forecasting_experiments.ipynb`, Drive folder `v5/`)
 
@@ -24,9 +25,9 @@ These files are written by the notebooks to `MyDrive/flood_access_pilot/` and co
 | `E6_federated.csv`, `E6_part_*.csv`, `E6_central_epochs_check.csv`, `E6_comm.json` | E6 federated learning | Table 11, Figure 6 |
 | `E7_equity.csv`, `E7_equity_gaps.csv` | E7 equity audit | Table 12, Figure 7 |
 | `E8_shap_features.csv`, `E8_shap_districts.csv` | E8 SHAP explanations | Table 13, Figure 8 |
-| `E9_graph_E1.csv` | E9 GraphSAGE test | Table 14 |
+| `E9_graph_E1.csv` | E9 GraphSAGE test (the strict-test run was skipped by the pre-registered stop rule) | Table 14 |
 | `E10_robustness.json` | E10 robustness and calibration | Table 15, Figure 9 |
-| `E11_map_benchmark.csv` | E11 travel-time benchmark | Section 6.11 |
+| `E11_map_benchmark.csv` | E11 travel-time benchmark (one row per populated cell) | Section 6.11 |
 | `E12_unosat.csv` | E12 UNOSAT benchmark | Table 16 |
 | `summary_x1_fd59ee.json` | All headline numbers in one file | — |
 

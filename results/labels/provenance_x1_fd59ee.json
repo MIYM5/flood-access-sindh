@@ -1,0 +1,169 @@
+{
+  "tag": "x1_fd59ee",
+  "created": "2026-11-26 08:23:30 UTC",
+  "districts": [
+    {
+      "district": "Kashmore",
+      "adm2_pcode": "PK710"
+    },
+    {
+      "district": "Shikarpur",
+      "adm2_pcode": "PK720"
+    },
+    {
+      "district": "Jacobabad",
+      "adm2_pcode": "PK707"
+    },
+    {
+      "district": "Larkana",
+      "adm2_pcode": "PK713"
+    },
+    {
+      "district": "Kambar Shahdad Kot",
+      "adm2_pcode": "PK709"
+    },
+    {
+      "district": "Dadu",
+      "adm2_pcode": "PK703"
+    },
+    {
+      "district": "Sukkur",
+      "adm2_pcode": "PK723"
+    },
+    {
+      "district": "Khairpur",
+      "adm2_pcode": "PK711"
+    },
+    {
+      "district": "Naushahro Feroze",
+      "adm2_pcode": "PK717"
+    }
+  ],
+  "boundaries": "OCHA COD-AB Pakistan via HDX, v01 (valid_on 2022-09-09 00:00:00)",
+  "crs": "EPSG:32642",
+  "grid_m": 1000,
+  "flood_grid_m": 50,
+  "buffer_m": 15000,
+  "events": {
+    "2022": {
+      "start": "2022-06-01",
+      "end": "2022-10-31",
+      "ref": [
+        "2022-03-01",
+        "2022-05-31"
+      ]
+    },
+    "2024": {
+      "start": "2024-06-01",
+      "end": "2024-10-31",
+      "ref": [
+        "2024-03-01",
+        "2024-05-31"
+      ]
+    },
+    "2025": {
+      "start": "2025-06-01",
+      "end": "2025-10-31",
+      "ref": [
+        "2025-03-01",
+        "2025-05-31"
+      ]
+    }
+  },
+  "window_days": 6,
+  "flood_sources": {
+    "primary": "Copernicus EMS Global Flood Monitoring, ensemble_flood_extent + exclusion_mask, via EODC STAC",
+    "gfm_items": {
+      "2022": 808,
+      "2024": 803,
+      "2025": 819
+    },
+    "secondary": "own Sentinel-1 GRD VV change detection (per relative orbit, pre-season reference)",
+    "urban_mask": "GHSL GHS-BUILT-S R2023A 2020, built-up share >= 0.25",
+    "hold_windows": 2,
+    "baseline_month": 6,
+    "recurrent_water_mask": {
+      "years": [
+        2023,
+        2024
+      ],
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "min_freq": 0.5,
+      "min_obs": 4,
+      "2023": {
+        "windows": 16,
+        "persistent_km2": 453.9625
+      },
+      "2024": {
+        "windows": 16,
+        "persistent_km2": 654.955
+      },
+      "recurrent_km2": 313.895
+    },
+    "scenarios": {
+      "opt": "unknown = passable",
+      "nbr": "unknown = flooded if >= 0.5 of observed px in 21x21 window",
+      "pes": "every unobserved road pixel impassable; facilities/residents judged on observed map",
+      "sar": "own SAR only, unlimited forward fill"
+    }
+  },
+  "sar_params": {
+    "vv_db": -16.0,
+    "diff_db": 3.0,
+    "focal_m": 50,
+    "min_conn": 8,
+    "slope_max": 5,
+    "perm_occ": 80,
+    "files": {
+      "2022": "sar2022_153d00_",
+      "2024": "sar2024_db7cc3_",
+      "2025": "sar2025_129ec7_"
+    }
+  },
+  "rain": "GPM IMERG V07 Final, daily sums",
+  "population": "WorldPop GP 100 m 2020 (unconstrained)",
+  "terrain": [
+    "SRTM GL1 v3",
+    "MERIT Hydro v1.0.1 HAND",
+    "JRC GSW v1.4 occurrence"
+  ],
+  "roads": {
+    "source": "OpenStreetMap via Geofabrik pakistan-latest.osm.pbf",
+    "nodes": 278595,
+    "edges": 677566
+  },
+  "facilities": {
+    "osm_plus": [
+      "/content/drive/MyDrive/flood_access_pilot/extra/Pakistan_Health_Facilities.shp"
+    ],
+    "private_clinics": false,
+    "n_snapped": 733,
+    "by_kind": {
+      "bhu/dispensary/mch": 481,
+      "hospital": 194,
+      "rhc": 37,
+      "clinic": 16,
+      "doctor": 5
+    }
+  },
+  "labels": {
+    "cut_min": 60,
+    "tau0_min": 90,
+    "beta": 1.5,
+    "edge_frac_thr": 0.2,
+    "edge_cnt_thr": 3,
+    "primary": "opt"
+  },
+  "packages": {
+    "earthengine-api": "1.7.39",
+    "osmium": "4.3.2",
+    "rasterio": "1.5.2",
+    "geopandas": "1.2.0",
+    "scipy": "1.16.3"
+  },
+  "python": "3.13.18"
+}
