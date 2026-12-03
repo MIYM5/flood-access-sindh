@@ -10,6 +10,8 @@ The study forecasts the **onset of flood-induced loss of healthcare access** (a 
 
 All inputs are public. No personal or patient data are used.
 
+**New to the topic?** Start with the [beginner's guide](docs/TUTORIAL.md): every step, platform, experiment, figure and table explained with everyday examples.
+
 ## Repository layout
 
 ```
@@ -22,6 +24,8 @@ figures/
   gen.py, map.py, map_points.csv   generators of the TikZ/PGFPlots figures of the article
   figstyle.tex                     shared preamble (Okabe-Ito palette, PGFPlots settings)
   tex/fig_*.tex                    the nine figures; \input them after figstyle.tex
+docs/
+  TUTORIAL.md                      plain-language guide to the whole study, with all nine figures
 results/
   labels/                          per-district peaks, source shares, GFM-SAR agreement, window logs (from notebook 02)
   model/                           experiment tables E1-E12 (from notebook 03)
