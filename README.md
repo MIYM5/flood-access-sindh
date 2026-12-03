@@ -1,6 +1,6 @@
 # Flood-Induced Loss of Healthcare Access in Northern Sindh — Code and Data
 
-[![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI.svg)](https://doi.org/ZENODO_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774974.svg)](https://doi.org/10.5281/zenodo.24774974)
 
 This repository holds the code, derived labels and result tables for the article
 
@@ -69,7 +69,7 @@ Each input remains under its provider's licence and terms of use. Derived travel
 
 Please cite the article and this archive (see `CITATION.cff`):
 
-> A. H. Sodhro and M. I. Y. Mughal, *Flood-induced loss of healthcare access in northern Sindh: code and data* (v1.0.0), Zenodo, 2026, doi: ZENODO_DOI.
+> A. H. Sodhro and M. I. Y. Mughal, *Flood-induced loss of healthcare access in northern Sindh: code and data* (v1.0.0), Zenodo, 2026, doi: 10.5281/zenodo.24774974.
 
 ## Contact
 

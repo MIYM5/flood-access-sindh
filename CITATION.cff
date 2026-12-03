@@ -5,7 +5,7 @@ version: 1.0.0
 date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/MIYM5/flood-access-sindh"
-doi: ZENODO_DOI
+doi: 10.5281/zenodo.24774974
 keywords: [flood, healthcare accessibility, federated learning, GeoAI, Sentinel-1, equity, Pakistan]
 authors:
   - family-names: Sodhro
