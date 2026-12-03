@@ -1,0 +1,39 @@
+\begin{tikzpicture}[node distance=4mm and 6mm, font=\scriptsize, execute at begin node={\hyphenpenalty=10000},
+  box/.style={draw=black!55, rounded corners=2pt, align=center, minimum height=9mm, text width=28mm, fill=white},
+  dbox/.style={box, fill=okblue!10, draw=okblue!70},
+  pbox/.style={box, fill=okorange!12, draw=okorange!80},
+  obox/.style={box, fill=okgreen!12, draw=okgreen!80},
+  arr/.style={-{Stealth[length=2mm]}, black!60, line width=0.5pt}]
+% column 1: open data
+\node[dbox] (gfm) {Copernicus GFM\\(EODC STAC, 20\,m)};
+\node[dbox, below=of gfm] (s1) {Sentinel-1 GRD\\(own change detection)};
+\node[dbox, below=of s1] (ghsl) {GHSL built-up\\(urban cores)};
+\node[dbox, below=of ghsl] (osm) {OSM roads +\\HDX facilities};
+\node[dbox, below=of osm] (pop) {WorldPop, COD-AB,\\terrain};
+\node[dbox, below=of pop] (met) {IMERG rainfall,\\GloFAS discharge};
+% column 2: label construction
+\node[pbox, right=of s1] (fuse) {Three-source fusion\\GFM $\rightarrow$ SAR $\rightarrow$ unknown};
+\node[pbox, below=of fuse] (rules) {Hold 12\,d, June baseline,\\recurrent-water mask};
+\node[pbox, below=of rules] (route) {Road removal, routing,\\travel time and 2SFCA};
+\node[obox, below=of route] (lab) {Onset labels\\4 scenarios $\times$ 3 events};
+% column 3: learning
+\node[pbox, right=of fuse] (feat) {30 features: state, rain,\\static, neighbourhood, river};
+\node[pbox, below=of feat] (models) {Gradient boosting (central)\\MLP: FedAvg, FedProx};
+\node[pbox, below=of models] (eval) {E1--E12: cross-event, strict,\\AoA, equity, SHAP, validation};
+\node[obox, below=of eval] (warn) {Ranked early warning\\per district, 0--12\,d};
+\draw[arr] (gfm.east) -- ++(3mm,0) |- (fuse.west);
+\draw[arr] (s1) -- (fuse);
+\draw[arr] (ghsl.east) -- ++(3mm,0) |- (fuse.west);
+\draw[arr] (osm.east) -- ++(3mm,0) |- (route.west);
+\draw[arr] (pop.east) -- ++(3mm,0) |- (route.west);
+\draw[arr] (fuse) -- (rules); \draw[arr] (rules) -- (route); \draw[arr] (route) -- (lab);
+\coordinate (bus) at ($(lab.east)+(3mm,0)$);
+\draw[arr] (met.east) -- (met.east -| bus) -- (bus |- feat.west) -- (feat.west);
+\draw[black!60, line width=0.5pt] (lab.east) -- (bus |- lab.east);
+\draw[arr] (feat) -- (models); \draw[arr] (models) -- (eval); \draw[arr] (eval) -- (warn);
+\begin{scope}[on background layer]
+\node[fit=(gfm)(met), draw=okblue!40, dashed, rounded corners, inner sep=2.5mm, label={[font=\scriptsize\bfseries]above:Open data}] {};
+\node[fit=(fuse)(lab), draw=okorange!50, dashed, rounded corners, inner sep=2.5mm, label={[font=\scriptsize\bfseries]above:Labels (Section 3)}] {};
+\node[fit=(feat)(warn), draw=okgreen!50, dashed, rounded corners, inner sep=2.5mm, label={[font=\scriptsize\bfseries]above:Forecasting (Sections 4--6)}] {};
+\end{scope}
+\end{tikzpicture}

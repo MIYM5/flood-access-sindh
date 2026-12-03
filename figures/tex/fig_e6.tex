@@ -1,0 +1,15 @@
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=14mm}, ybar, ymin=0.65, ymax=0.88, height=5.2cm,
+  symbolic x coords={2022,2024,2025}, xtick=data, ymajorgrids, enlarge x limits=0.25, ylabel={Mean AUC over districts}, area legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=3}]
+\nextgroupplot[title={Seen clients (in the federation)}, width=0.56\textwidth, bar width=5pt, title style={yshift=6mm}]
+\addplot[fill=okgrey!60, draw=none] coordinates {(2022,0.7) (2024,0.821) (2025,0.771)};\addlegendentry{Local MLP}
+\addplot[fill=okblue, draw=none] coordinates {(2022,0.788) (2024,0.839) (2025,0.811)};\addlegendentry{FedAvg}
+\addplot[fill=oksky, draw=none] coordinates {(2022,0.776) (2024,0.851) (2025,0.825)};\addlegendentry{FedProx}
+\addplot[fill=okorange, draw=none] coordinates {(2022,0.718) (2024,0.797) (2025,0.762)};\addlegendentry{Central MLP}
+\addplot[fill=okgreen, draw=none] coordinates {(2022,0.837) (2024,0.852) (2025,0.841)};\addlegendentry{Central GB}
+\nextgroupplot[title={Unseen clients (left out)}, width=0.42\textwidth, bar width=6pt, title style={yshift=6mm}]
+\addplot[fill=okblue, draw=none] coordinates {(2022,0.752) (2024,0.811) (2025,0.782)};\addlegendentry{FedAvg}
+\addplot[fill=okorange, draw=none] coordinates {(2022,0.716) (2024,0.746) (2025,0.736)};\addlegendentry{Central MLP}
+\addplot[fill=okgrey, draw=none] coordinates {(2022,0.692) (2024,0.737) (2025,0.763)};\addlegendentry{Heuristic}
+\end{groupplot}
+\end{tikzpicture}

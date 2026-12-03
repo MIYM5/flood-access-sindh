@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\begin{axis}[xbar stacked, width=0.8\textwidth, height=3.9cm, xmin=0, xmax=100, bar width=9pt, ytick={1,2,3}, yticklabels={2022,2024,2025},
+  y dir=reverse, ymin=0.4, ymax=3.6, xlabel={Share of total mean $|$SHAP$|$ (\%)}, legend style={at={(0.5,1.03)}, anchor=south, legend columns=5}, xmajorgrids,
+  nodes near coords={\pgfmathprintnumber[fixed, fixed zerofill, precision=1]{\pgfplotspointmeta}}, clip=false, nodes near coords style={font=\tiny, color=white}, point meta=explicit]
+\addplot[fill=okred, draw=white, line width=0.4pt] coordinates {(30.9,1) [30.9] (29.7,2) [29.7] (24.4,3) [24.4]};\addlegendentry{State}
+\addplot[fill=okblue, draw=white, line width=0.4pt] coordinates {(25.8,1) [25.8] (23.7,2) [23.7] (22.4,3) [22.4]};\addlegendentry{Rainfall}
+\addplot[fill=okorange, draw=white, line width=0.4pt] coordinates {(20.1,1) [20.1] (21.1,2) [21.1] (23.3,3) [23.3]};\addlegendentry{Neighbourhood}
+\addplot[fill=okgreen, draw=white, line width=0.4pt] coordinates {(12.4,1) [12.4] (13.7,2) [13.7] (18.8,3) [18.8]};\addlegendentry{Hydrological}
+\addplot[fill=okgrey!60, draw=white, line width=0.4pt] coordinates {(10.9,1) [10.9] (11.8,2) [11.8] (11.0,3) [11.0]};\addlegendentry{Static}
+\end{axis}
+\end{tikzpicture}

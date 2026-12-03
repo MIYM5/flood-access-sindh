@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Flood-induced loss of healthcare access in northern Sindh: code and data"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/MIYM5/flood-access-sindh"
+doi: ZENODO_DOI
+keywords: [flood, healthcare accessibility, federated learning, GeoAI, Sentinel-1, equity, Pakistan]
+authors:
+  - family-names: Sodhro
+    given-names: Ali Hassan
+    affiliation: "University West, Sweden; Kristianstad University, Sweden"
+  - family-names: Mughal
+    given-names: Muhammad Irfan Younas
+    affiliation: "Sukkur IBA University, Pakistan"
+    orcid: "https://orcid.org/0000-0003-3743-4710"
+preferred-citation:
+  type: article
+  title: "Toward Early Warning of Flood-Induced Loss of Healthcare Access—Transferable and Federated Forecasting from Open Satellite Data"
+  journal: "Urban Science"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Sodhro
+      given-names: Ali Hassan
+    - family-names: Mughal
+      given-names: Muhammad Irfan Younas

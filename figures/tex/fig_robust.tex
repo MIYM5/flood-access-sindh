@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=16mm}, width=0.46\textwidth, height=4.8cm, ymajorgrids]
+\nextgroupplot[title={(a) Cut-off threshold}, xlabel={Threshold (min)}, ylabel={AUC (base model)}, xtick={30,60,90,120}, ymin=0.65, ymax=0.95, legend style={at={(0.5,-0.3)}, anchor=north, legend columns=4}]
+\addplot[okred, mark=*, line width=0.9pt] coordinates {(30,0.866) (60,0.844) (90,0.833) (120,0.822)};\addlegendentry{2022}
+\addplot[okorange, mark=square*, line width=0.9pt] coordinates {(30,0.903) (60,0.906) (90,0.906) (120,0.898)};\addlegendentry{2024}
+\addplot[okblue, mark=triangle*, line width=0.9pt] coordinates {(30,0.856) (60,0.852) (90,0.852) (120,0.851)};\addlegendentry{2025}
+\addplot[okgrey, dashed, mark=o, line width=0.7pt] coordinates {(30,0.710) (60,0.700) (90,0.697) (120,0.698)};\addlegendentry{Heuristic 2022}
+\nextgroupplot[title={(b) Early warning at 10\% budget}, ybar, bar width=7pt, symbolic x coords={2022,2024,2025}, xtick=data, enlarge x limits=0.3,
+  ylabel={Affected population warned}, ymin=0, ymax=0.8, area legend, legend style={at={(0.5,-0.18)}, anchor=north, legend columns=3}]
+\addplot[fill=okblue, draw=none] coordinates {(2022,0.376) (2024,0.465) (2025,0.560)};\addlegendentry{1 window ahead}
+\addplot[fill=oksky, draw=none] coordinates {(2022,0.193) (2024,0.290) (2025,0.242)};\addlegendentry{2 windows ahead}
+\addplot[fill=okgreen, draw=none] coordinates {(2022,0.473) (2024,0.597) (2025,0.661)};\addlegendentry{Either}
+\end{groupplot}
+\end{tikzpicture}

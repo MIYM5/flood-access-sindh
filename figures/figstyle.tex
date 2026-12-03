@@ -1,0 +1,16 @@
+% Shared style for all figures (Okabe-Ito colour-blind-safe palette)
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots,fillbetween,colormaps}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\definecolor{okblue}{HTML}{0072B2}
+\definecolor{okorange}{HTML}{E69F00}
+\definecolor{okgreen}{HTML}{009E73}
+\definecolor{okred}{HTML}{D55E00}
+\definecolor{okpurple}{HTML}{CC79A7}
+\definecolor{oksky}{HTML}{56B4E9}
+\definecolor{okyellow}{HTML}{F0E442}
+\definecolor{okgrey}{HTML}{7F7F7F}
+\pgfplotsset{every axis/.append style={font=\footnotesize, tick style={black!60}, axis line style={black!60},
+  grid style={black!12, line width=0.3pt}, legend style={draw=none, fill=none, font=\scriptsize}, label style={font=\footnotesize}}}

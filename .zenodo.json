@@ -1,0 +1,12 @@
+{
+  "title": "Flood-induced loss of healthcare access in northern Sindh: code and data",
+  "upload_type": "software",
+  "description": "Code, derived access labels and result tables for the article 'Toward Early Warning of Flood-Induced Loss of Healthcare Access—Transferable and Federated Forecasting from Open Satellite Data' (submitted to Urban Science, MDPI). The notebooks build 6-day flood maps from the Copernicus GFM product, compute travel-time-based onset labels of loss of healthcare access for nine districts of northern Sindh (2022, 2024 and 2025 floods), and run experiments E1-E12: leave-one-event-out and strict district-and-event transfer, area of applicability, label sensitivity, federated learning (FedAvg, FedProx), equity audit, SHAP explanations, a GraphSAGE test, robustness checks and external benchmarks. All inputs are public.",
+  "creators": [
+    {"name": "Sodhro, Ali Hassan", "affiliation": "University West; Kristianstad University"},
+    {"name": "Mughal, Muhammad Irfan Younas", "affiliation": "Sukkur IBA University", "orcid": "0000-0003-3743-4710"}
+  ],
+  "keywords": ["flood", "healthcare accessibility", "urban mobility", "federated learning", "GeoAI", "Sentinel-1", "equity", "Pakistan"],
+  "license": "MIT",
+  "access_right": "open"
+}

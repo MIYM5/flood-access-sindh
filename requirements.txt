@@ -1,0 +1,22 @@
+# Tested on Google Colab (Python 3.12); versions are recorded in each run's provenance file.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+shap
+geopandas
+shapely
+pyproj
+pyogrio
+rasterio
+xarray
+netCDF4
+cfgrib
+cdsapi>=0.7.7
+earthengine-api
+osmium
+pystac-client
+pyarrow
+requests
+matplotlib
